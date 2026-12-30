@@ -7,24 +7,24 @@
                             http://www.google.com/schemas/sitemap-image/1.1
                             http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
 
-  <!-- Master Identity Hub: mphathisi.com -->
+  <!-- Master Identity Hub: www.mphathisi.com -->
   <url>
-    <loc>https://mphathisi.com/</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>daily</changefreq>
+    <loc>https://www.mphathisi.com/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://mphathisi.com/mphathisi%20logo.png</image:loc>
-      <image:title>Mphathisi Ndlovu (The Teq-master) Logo</image:title>
-      <image:caption>Official logo and identity symbol of Mphathisi Ndlovu, Computer Science engineer at NUST Zimbabwe</image:caption>
+      <image:loc>https://www.mphathisi.com/mphathisi%20logo.png</image:loc>
+      <image:title>Mphathisi Ndlovu (Mphatic / Teqmaster) Logo</image:title>
+      <image:caption>Official logo and identity symbol of Mphathisi Ndlovu, Computer Science engineer at NUST Zimbabwe and Team Lead at iDevMight29K (M.P.A.S)</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://mphathisi.com/yallo%20image.png</image:loc>
+      <image:loc>https://www.mphathisi.com/yallo%20image.png</image:loc>
       <image:title>Yallo AI Learning Companion by Mphathisi Ndlovu</image:title>
       <image:caption>Kid-Safe AI learning companion developed by Mphathisi Ndlovu</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://mphathisi.com/safenet%20image.png</image:loc>
+      <image:loc>https://www.mphathisi.com/safenet%20image.png</image:loc>
       <image:title>SafeNet NUST Security System by Mphathisi Ndlovu</image:title>
       <image:caption>Smart campus security system developed for NUST Zimbabwe by Mphathisi Ndlovu</image:caption>
     </image:image>
@@ -32,89 +32,34 @@
 
   <!-- Page: Projects & Subdomain Ecosystem -->
   <url>
-    <loc>https://mphathisi.com/projects.html</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>daily</changefreq>
+    <loc>https://www.mphathisi.com/projects.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
 
   <!-- Page: Skills & Core Engineering Architectures -->
   <url>
-    <loc>https://mphathisi.com/skills.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <loc>https://www.mphathisi.com/skills.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
 
   <!-- Page: Direct Handshake & Contact -->
   <url>
-    <loc>https://mphathisi.com/contact.html</loc>
-    <lastmod>2026-08-05</lastmod>
+    <loc>https://www.mphathisi.com/contact.html</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
 
   <!-- Page: ZIMKNOWS Sources, Slide Deck & Media -->
   <url>
-    <loc>https://mphathisi.com/sources.html</loc>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-  </url>
-
-  <!-- Subdomain 1: Okotunes (Spatial Audio Streamer) -->
-  <url>
-    <loc>https://okotunes.mphathisi.com/</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-    <image:image>
-      <image:loc>https://mphathisi.com/mphathisi%20logo.png</image:loc>
-      <image:title>Okotunes MSpot Spatial Audio Player</image:title>
-      <image:caption>High-performance local audio streaming web app built by Mphathisi Ndlovu</image:caption>
-    </image:image>
-  </url>
-
-  <!-- Subdomain 2: iDevMight (Developer Hub & Yallo AI) -->
-  <url>
-    <loc>https://idevmight.mphathisi.com/</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.95</priority>
-    <image:image>
-      <image:loc>https://mphathisi.com/yallo%20image.png</image:loc>
-      <image:title>iDevMight Developer Hub &amp; Yallo AI Engine</image:title>
-      <image:caption>Developer tutorial dashboard and kid-safe Yallo AI companion by Mphathisi Ndlovu</image:caption>
-    </image:image>
-  </url>
-
-  <!-- Subdomain 3: Study Break (Productivity Timer) -->
-  <url>
-    <loc>https://studybreak.mphathisi.com/</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-  </url>
-
-  <!-- Subdomain 4: Notak (Markdown Workspace) -->
-  <url>
-    <loc>https://notak.mphathisi.com/</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.90</priority>
-  </url>
-
-  <!-- Subdomain 5: Interactive CV (Resume & SafeNet Security) -->
-  <url>
-    <loc>https://cv.mphathisi.com/</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.98</priority>
-    <image:image>
-      <image:loc>https://mphathisi.com/safenet%20image.png</image:loc>
-      <image:title>Interactive CV &amp; SafeNet Security Report</image:title>
-      <image:caption>Official curriculum vitae and NUST SafeNet security system design by Mphathisi Ndlovu</image:caption>
-    </image:image>
+    <loc>https://www.mphathisi.com/sources.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
   </url>
 
 </urlset>
